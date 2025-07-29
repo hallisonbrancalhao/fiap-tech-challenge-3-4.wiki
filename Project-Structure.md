@@ -2,6 +2,7 @@
 
 O projeto segue uma arquitetura baseada em camadas (Clean Architecture) para separar responsabilidades.
 
+```
 lib/
 ├── common/         # Widgets e Blocs comuns e reutilizáveis
 ├── core/           # Configurações globais e utilitários (ex: DI, rotas)
