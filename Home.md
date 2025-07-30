@@ -1,10 +1,16 @@
-# Bem-vindo à Wiki do Tech Challenge 3 - FIAP
+# Bem-vindo à Wiki do Tech Challenge 3 e 4 - FIAP
 
-Este projeto é um aplicativo de gerenciamento financeiro desenvolvido em **Flutter** para o Tech Challenge 3/5 da FIAP.
+Este projeto é um aplicativo de gerenciamento financeiro desenvolvido em **Flutter** para o Tech Challenge 3 e 4 da FIAP.
 
-## Vídeo Demonstrativo
+O projeto 3 foi para aplicação de aprendizado da linguagem Dart em mobile através do framework flutter;
 
-O vídeo demonstrativo do projeto pode ser acessado no link a seguir: [Vídeo Demonstrativo](https://www.youtube.com/watch?v=K68NQv2fqoU)
+O projeto 4 teve como objetivo de estudos dos conceitos de Arquitetura Front-end Moderna, Performance e Otimização e Segurança no Desenvolvimento. Para isso escolhemos o refatorar o app Flutter que havíamos desenvolvido no Tech Challenge 3;
+
+## Vídeos Demonstrativos
+
+O vídeo demonstrativo do projeto 3 pode ser acessado no link a seguir: [Vídeo Demonstrativo](https://www.youtube.com/watch?v=K68NQv2fqoU)
+
+O vídeo demonstrativo do projeto 4 pode ser acessado no link a seguir: [Vídeo Demonstrativo]()
 
 ## Navegação
 
