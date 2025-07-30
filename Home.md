@@ -12,6 +12,10 @@ O vídeo demonstrativo do projeto 3 pode ser acessado no link a seguir: [Vídeo 
 
 O vídeo demonstrativo do projeto 4 pode ser acessado no link a seguir: [Vídeo Demonstrativo]()
 
+### Demonstração camada de segurança two factor authenticator (TFA) - PIN:
+
+![pin_demonstration_gif](https://github.com/user-attachments/assets/7a780ca0-8e03-44ce-b0e9-19d6495333ed)
+
 ## Navegação
 
 Para começar, navegue pelas páginas da Wiki usando os links abaixo ou o menu lateral:
